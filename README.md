@@ -1,5 +1,5 @@
 # SupplyShield × DefenceOps Pro
-### Cinematic MBA SCM Intelligence Platform — B2B SaaS Portfolio Project
+### SCM Intelligence Platform —  Portfolio Project
 
 ---
 
